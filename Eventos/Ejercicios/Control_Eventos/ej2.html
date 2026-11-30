@@ -17,9 +17,9 @@
             document.addEventListener("keydown", (e) => {
                 console.log(e.key); // Muestra la tecla que sale
                 console.log(e.code); // Muestra el código de la tecla
-                console.log(e.repeat); 
-                console.log(e.isComposing);
-                console.log(e.target);
+                console.log(e.repeat); // Muestra si se mantiene pulsada la tecla para que se repita
+                console.log(e.isComposing); // Muestra si se escribe una letra compuesta de varias teclas (è, kanjis...)
+                console.log(e.target); // el objeto sobre el que se lanza el evento
             })
         }
         

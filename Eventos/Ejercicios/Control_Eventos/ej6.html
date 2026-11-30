@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Práctica de eventos</title>
+    <link rel="stylesheet" href="ej6.css" />
+    <script src="ej6.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <h1>Práctica de eventos</h1>
+      <section id="zona-exterior">
+        <h2>Zona exterior</h2>
+        <p>Pulsa aquí o en alguno de los elementos interiores.</p>
+        <div id="zona-interior">
+          <h3>Zona interior</h3>
+          <p>Pulsa aquí, pero fuera del botón.</p>
+          <button id="boton" type="button">Pulsar botón</button>
+        </div>
+      </section>
+      <section class="bloque">
+        <h2>Enlace</h2>
+        <p>
+          <a id="enlace" href="https://example.com">
+            Abrir página de ejemplo
+          </a>
+        </p>
+      </section>
+      <section class="bloque">
+        <h2>Formulario</h2>
+        <form id="formulario">
+          <label for="nombre">Nombre:</label>
+          <input type="text" id="nombre" name="nombre" />
+          <button type="submit">Enviar formulario</button>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>

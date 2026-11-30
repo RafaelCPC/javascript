@@ -1,0 +1,50 @@
+* {
+ box-sizing: border-box;
+}
+body {
+ margin: 0;
+ padding: 24px;
+ font-family: Arial, sans-serif;
+ background-color: #f2f5f9;
+ color: #1f2937;
+}
+main {
+ max-width: 800px;
+ margin: 0 auto;
+}
+h1 {
+ color: #174a7e;
+}
+section {
+ margin: 20px 0;
+ padding: 20px;
+ border: 2px solid #174a7e;
+ border-radius: 8px;
+background-color: #ffffff;
+}
+#zona-exterior {
+ background-color: #e4effb;
+}
+#zona-interior {
+ margin-top: 16px;
+ border-color: #4385c6;
+ background-color: #d2e5f8;
+}
+button {
+ padding: 10px 16px;
+ border: 0;
+ border-radius: 5px;
+ background-color: #174a7e;
+ color: white;
+ cursor: pointer;
+}
+button:hover {
+ background-color: #0e355c;
+}
+input {
+ margin: 8px;
+ padding: 8px;
+}
+a {
+ color: #174a7e;
+}
