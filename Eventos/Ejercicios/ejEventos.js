@@ -9,7 +9,7 @@ window.onload= () => {
     let colEl = colores[i]; 
 
 
-    // A)
+    // A) Comentado para que funcione B
         // tab.addEventListener("click", (e) => {
         //     if (e.target != e.currentTarget){
         //     e.target.style.backgroundColor = "cadetblue";
@@ -30,9 +30,7 @@ window.onload= () => {
             colEl = colores[i]; 
         })
         tab.addEventListener("click", (e) => {
-            if (e.target != e.currentTarget){
-            e.target.style.backgroundColor = colEl;
-            }
+            if (e.target != e.currentTarget) e.target.style.backgroundColor = colEl;
         })
 
     // C) 
@@ -52,7 +50,7 @@ window.onload= () => {
         }
     })
     abajo.addEventListener("click", () => {
-        if(rand < 55) {
+        if(rand < 56) {
             celda[rand].classList.remove("activa");
             rand += 8; 
             celda[rand].classList.add("activa");
@@ -83,7 +81,7 @@ window.onload= () => {
             }
         }
         if(e.key == "s") {
-            if(rand < 55) {
+            if(rand < 56) {
                 celda[rand].classList.remove("activa");
                 rand += 8; 
                 celda[rand].classList.add("activa");
