@@ -15,7 +15,8 @@ grafica.addEventListener("change", (e) => {
 
     if(vali.includes(e.target.value)) {
         // eval permite ejecutar un string como si fuera código
-        eval(e.target.value).forEach(ele => {                  
+        
+        eval(vali[e.target.selectedIndex]).forEach(ele => {                  
             opt = document.createElement("option");
             opt.value = ele;
             optText = document.createTextNode(ele);

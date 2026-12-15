@@ -30,7 +30,7 @@ envi.addEventListener("submit", (e) => {
     corr = true; 
 
     // DNI
-    num = dni.value.substr(0,dni.value.length-1);
+    num = parseInt(dni);
     dniLet = dni.value.substr(dni.value.length-1);
     
     if((num.toString().length != 8 || letra[num % 23] !== dniLet) && !err) {
